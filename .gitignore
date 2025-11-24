@@ -1,0 +1,26 @@
+# Go binaries and vendor directory
+/backend/bin
+/backend/vendor
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test artifacts
+*.test
+/backend/share_test.txt
+
+# Log files
+*.log
+
+# Local data
+/minio-data/
+/testbucket-docker/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
